@@ -7,7 +7,8 @@
   ],
   "grant_types": [
     "authorization_code",
-    "refresh_token"
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:jwt-bearer"
   ],
   "response_types": [
     "code"
