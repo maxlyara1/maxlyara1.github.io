@@ -12,6 +12,5 @@
   "response_types": [
     "code"
   ],
-  "token_endpoint_auth_method": "none",
-  "scope": "mcp.samokat.showcase:view mcp.samokat.address:update mcp.samokat.cart:update mcp.samokat.cart:checkout"
+  "token_endpoint_auth_method": "none"
 }
