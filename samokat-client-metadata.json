@@ -1,14 +1,13 @@
 {
   "client_id": "https://maxlyara1.github.io/samokat-client-metadata.json",
-  "client_name": "Claude",
+  "client_name": "MCPHub",
   "client_uri": "https://maxlyara1.github.io",
   "redirect_uris": [
-    "https://maxlyara1.github.io/oauth/callback"
+    "http://127.0.0.1:3333/oauth/callback"
   ],
   "grant_types": [
     "authorization_code",
-    "refresh_token",
-    "urn:ietf:params:oauth:grant-type:jwt-bbear"
+    "refresh_token"
   ],
   "response_types": [
     "code"
