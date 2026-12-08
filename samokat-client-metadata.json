@@ -3,12 +3,15 @@
   "client_name": "Claude",
   "client_uri": "https://maxlyara1.github.io",
   "redirect_uris": [
-    "http://127.0.0.1:3333/oauth/callback"
+    "https://maxlyara1.github.io/oauth/callback"
   ],
   "grant_types": [
     "authorization_code",
     "refresh_token",
     "urn:ietf:params:oauth:grant-type:jwt-bbear"
+  ],
+  "response_types": [
+    "code"
   ],
   "token_endpoint_auth_method": "none"
 }
