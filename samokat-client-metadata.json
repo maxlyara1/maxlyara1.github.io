@@ -1,7 +1,7 @@
 {
   "client_id": "https://maxlyara1.github.io/samokat-client-metadata.json",
   "client_name": "MCPHub",
-  "client_uri": "http://127.0.0.1:3333",
+  "client_uri": "https://maxlyara1.github.io",
   "redirect_uris": [
     "http://127.0.0.1:3333/oauth/callback",
     "https://maxlyara1.github.io/oauth/callback"
