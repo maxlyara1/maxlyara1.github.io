@@ -3,7 +3,8 @@
   "client_name": "MCPHub",
   "client_uri": "http://127.0.0.1:3333",
   "redirect_uris": [
-    "http://127.0.0.1:3333/oauth/callback"
+    "http://127.0.0.1:3333/oauth/callback",
+    "https://maxlyara1.github.io/oauth/callback"
   ],
   "grant_types": [
     "authorization_code",
